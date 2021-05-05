@@ -3,8 +3,6 @@
 
 * [Game Concept Document](./Game-Concept-Document)
 
----
-
 ## Project Information
 
 ### Members
