@@ -1,7 +1,7 @@
 # DJCO 2020/2021
 ## Team J - [insert game name here]
 
-* [Game Concept Document](../Game-Concept-Document)
+* [Game Concept Document](./Game-Concept-Document)
 
 ---
 
