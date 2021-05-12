@@ -13,5 +13,6 @@
 * João Ribeiro ([Fujicsso](https://github.com/Fujicsso))
 
 ### Relevant Links
-* [Google Drive](https://drive.google.com/drive/u/0/folders/1NvalER5ZWuYMo6L5u9YwCJMzSDOPRJoJ)
+* [Google Drive - Docs](https://drive.google.com/drive/u/0/folders/1NvalER5ZWuYMo6L5u9YwCJMzSDOPRJoJ)
+* [Google Drive - Assets](https://drive.google.com/drive/folders/1oymLNv2czUQyPS9YHL8oInXzNkBXOYeh?usp=sharing)
 * [Moodle page](https://moodle.up.pt/course/view.php?id=1671)
