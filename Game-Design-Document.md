@@ -1,7 +1,5 @@
 # Figmentum
 
-![U.Porto](https://lh5.googleusercontent.com/R1t-In5mD4f2ByiGa115oiDRJNLa4Vsj2o9ALBr1z5tdxl07s3Nv1hi9cmz8WvaN-BfjSeN6yIMeSw7ELvYRfe82V1t-Ys1MkjjiiSgS1_g3TNTIOFZWroSwbMuk_3s8cqrkIZJm)
-
 ![Teaser](https://lh5.googleusercontent.com/9F_X8y8H_Bey-cbTTg6G7-lqsxYyg0zOM20Upgy6qgY-uL-coNvJaYCRZjPuu0BAA9D7A2cni-4o0CBPBXnuuTO18ZaUvAJQjTjXFsO6nyibq4MG-8rigFrMcZ_GERkwGS5shy3X)
 
 ## Game Overview
