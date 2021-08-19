@@ -7,11 +7,19 @@
 ## Project Information
 
 ### Members
+#### Game Developers
 * Carlos Soeiro ([CMGS5](https://github.com/cmgs5))
 * Diogo Machado ([diogosmac](https://github.com/diogosmac))
-* Inês Oliveira ([inesagnes02](https://github.com/inesagnes02))
 * José Matias ([safarsaitam](https://github.com/safarsaitam))
 * João Ribeiro ([Fujicsso](https://github.com/Fujicsso))
+
+#### 3D Modeller and Concept Artist
+* Inês Oliveira ([inesagnes02](https://github.com/inesagnes02))
+
+#### Sound Designers
+* Guilherme Pimenta ([guidsp](https://github.com/guidsp))
+* Christian Torresan
+* Zijing Cao
 
 ### Relevant Links
 * [Google Drive - Docs](https://drive.google.com/drive/u/0/folders/1NvalER5ZWuYMo6L5u9YwCJMzSDOPRJoJ)
