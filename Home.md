@@ -2,6 +2,7 @@
 ## Team J - Figmentum
 
 * [Game Concept Document](./Game-Concept-Document)
+* [Game Design Document](./Game-Design-Document)
 
 ## Project Information
 
