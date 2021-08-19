@@ -1,5 +1,5 @@
 # DJCO 2020/2021
-## Team J - [insert game name here]
+## Team J - Figmentum
 
 * [Game Concept Document](./Game-Concept-Document)
 
